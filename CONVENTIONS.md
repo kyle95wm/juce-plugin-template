@@ -15,6 +15,7 @@ Add a row here **before** releasing a new plugin. Codes are permanent.
 | ADCompressor | `Adcp` | `com.kyle95wm.adcompressor` | [kyle95wm/ad-compressor](https://github.com/kyle95wm/ad-compressor) | amber `#ffb238` | `aufx` |
 | VODeclicker | `VoDc` | `com.kyle95wm.vodeclicker` | [kyle95wm/vo-declicker](https://github.com/kyle95wm/vo-declicker) | violet `#a78bfa` | `aufx` |
 | VOMeter | `VoMt` | `com.kyle95wm.vometer` | [kyle95wm/vo-meter](https://github.com/kyle95wm/vo-meter) | indigo `#818cf8` | `aufx` |
+| VOLimit | `VoLm` | `com.kyle95wm.volimit` | [kyle95wm/vo-limit](https://github.com/kyle95wm/vo-limit) | cyan `#22d3ee` | `aufx` |
 | ~~VOEQ~~ (retired 2026-11-24, do not reuse) | `VoEq` | `com.kyle95wm.voeq` | kyle95wm/vo-eq (deleted) | teal `#2dd4bf` | `aufx` |
 
 ## Naming
