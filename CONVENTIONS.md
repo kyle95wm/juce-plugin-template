@@ -125,6 +125,11 @@ thread. The footer always offers *Check for updates* (→ *Download* when newer)
   - Switches: pill toggles (`brand::makePill`) in a centred row above the footer,
     `ACTIVE` / `BYPASSED` for Bypass. On = filled with the accent (or a stated colour).
   - Footer: `UpdateFooter` across the bottom (`brand::footerHeight` = 58).
+- **Meters:** bars show the level or gain reduction right now. The number for a peak or
+  gain reduction holds the highest value until it's reset (click the meters, or the
+  plugin's own reset button), and holds nothing while bypassed. Keep that maximum in the
+  processor, raised on every block, so it's never missed or lost when the window closes.
+  Gains that go both ways (ride, makeup, match) show the current value.
 - **Bypass:** an internal, automatable `bypass` parameter that is also returned
   from `getBypassParameter()`, click-free and latency-compensated.
 - **Non-ASCII text:** a plain literal is read as Latin-1, so `·`, `–`, `→`, `µ`
